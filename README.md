@@ -50,9 +50,10 @@ marketplace/
 
 ## Content sources
 
-All copy is drawn from the repository's own documentation and the live market page
-(`apps/web/src/pages/public/PublicMarketPage.tsx`): the hero, the five listing
+All copy is drawn from the framework repository's own documentation and the
+market page as it was when the public site shipped: the hero, the five listing
 categories, discovery mechanics (search, filters, saved searches, the synchronized
 map), the two settlement rails and the on-chain verification rule, and the
-synthetic-demo-data honesty note from `PRODUCT.md`. If the product changes, update
-this site to match.
+synthetic-demo-data honesty note from `PRODUCT.md`. The market now lives inside
+the workspace (sign in to browse); if the product changes, update this site to
+match.
